@@ -90,4 +90,8 @@ make
 
 Made by Brad "Number One" Ploeger. Built with [PVSnesLib](https://github.com/alekmaul/pvsneslib) by Alekmaul and contributors, which also supplies the 8x8 font. Trail data, text and art come from the web version of Fourteen States.
 
+## License
+
+Released under the [MIT License](LICENSE). You may use, change, share or sell this code, as long as you keep the copyright notice and license with it. PVSnesLib, and the font that comes from it, are under PVSnesLib's own MIT license.
+
 This game isn't affiliated with the Appalachian Trail Conservancy, the National Park Service, Baxter State Park or anyone else who runs the trail. Please don't plan a real hike with it. Start with the [Appalachian Trail Conservancy](https://appalachiantrail.org/) instead.
