@@ -1,0 +1,13 @@
+*.obj
+*.sym
+*.symfull
+*.log
+*.ps
+*.asp
+linkfile
+hdr.asm
+src/*.asm
+fourteen_states.sfc
+tools/art/
+tools/game.json
+tools/engine.js
