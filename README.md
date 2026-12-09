@@ -8,8 +8,10 @@ A Super NES version of [Fourteen States](https://bradploeger.com/games/fourteen-
 
 ## Download and play
 
-1. Go to the [Releases page](https://github.com/bradploeger/fourteen-states-rom/releases) and download `fourteen_states.sfc` from the newest release.
+1. Download [`fourteen_states-v1.0-rc1.sfc`](https://github.com/bradploeger/fourteen-states-rom/raw/main/release/fourteen_states-v1.0-rc1.sfc) from the `release` folder. Builds are also listed on the [Releases page](https://github.com/bradploeger/fourteen-states-rom/releases) when one is published there.
 2. Open it in a Super NES emulator such as [Snes9x](https://www.snes9x.com/), [bsnes](https://github.com/bsnes-emu/bsnes) or [Mesen](https://www.mesen.ca/).
+
+`release/SHA256SUMS` has the checksum if you want to check your download.
 
 ### Controls
 
@@ -63,7 +65,7 @@ You need Linux or macOS (Windows works through WSL), `make`, `gcc`, `cmake`, Pyt
    make
    ```
 
-   This writes `fourteen_states.sfc`, a 1 MB LoROM image.
+   This writes `fourteen_states.sfc`, a 1 MB LoROM image. It should match `release/fourteen_states-v1.0-rc1.sfc` byte for byte.
 
 ### Rebuilding the art and game data
 
