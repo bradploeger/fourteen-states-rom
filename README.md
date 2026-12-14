@@ -90,6 +90,10 @@ make
 
 Made by Brad "Number One" Ploeger. Built with [PVSnesLib](https://github.com/alekmaul/pvsneslib) by Alekmaul and contributors, which also supplies the 8x8 font. Trail data, text and art come from the web version of Fourteen States.
 
+## Manifesto
+
+I build every project by the principles in my personal manifesto on privacy, freedom, transparency and authenticity. Like the browser version of Fourteen States, the ROM has no accounts and collects nothing about the people who play it. Read the full text in [MANIFESTO.md](MANIFESTO.md) or at [bradploeger.com/manifesto](https://bradploeger.com/manifesto/).
+
 ## License
 
 Released under the [MIT License](LICENSE). You may use, change, share or sell this code, as long as you keep the copyright notice and license with it. PVSnesLib, and the font that comes from it, are under PVSnesLib's own MIT license.
